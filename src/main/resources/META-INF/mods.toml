@@ -1,0 +1,33 @@
+modLoader="javafml"
+loaderVersion="[40,)"
+license="MIT"
+
+[[mods]]
+modId="tfcah"
+version="${file.jarVersion}"
+displayName="TerraFirmaCraft Anvil Helper"
+displayURL="https://github.com/TerraFirmaCraftCompat/TerraFirmaCraftAnvilHelper"
+logoFile="tfcah.png"
+authors="Fox2code (1.18.2 Forge port)"
+description='''Client-side helper mod that highlights the optimal button sequence on TerraFirmaCraft anvils for Forge 1.18.2.'''
+
+[[dependencies.tfcah]]
+    modId="forge"
+    mandatory=true
+    versionRange="[40,)"
+    ordering="NONE"
+    side="CLIENT"
+
+[[dependencies.tfcah]]
+    modId="minecraft"
+    mandatory=true
+    versionRange="[1.18.2,1.19)"
+    ordering="NONE"
+    side="CLIENT"
+
+[[dependencies.tfcah]]
+    modId="tfc"
+    mandatory=true
+    versionRange="[2.2,)"
+    ordering="AFTER"
+    side="CLIENT"

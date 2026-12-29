@@ -1,0 +1,15 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.fox2code.tfcah.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "refmap": "tfcah.refmap.json",
+  "mixins": [],
+  "client": [
+    "MixinAnvilScreen",
+    "MixinAnvilStepButton"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
